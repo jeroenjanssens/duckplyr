@@ -4,7 +4,7 @@
       case_match(1)
     Condition
       Error in `case_match()`:
-      ! At least one condition must be supplied.
+      ! `...` can't be empty.
 
 ---
 
@@ -12,7 +12,7 @@
       case_match(1, NULL)
     Condition
       Error in `case_match()`:
-      ! At least one condition must be supplied.
+      ! `...` can't be empty.
 
 # `.default` is part of common type computation
 
@@ -20,7 +20,7 @@
       case_match(1, 1 ~ 1L, .default = "x")
     Condition
       Error in `case_match()`:
-      ! Can't combine `..1 (right)` <integer> and `.default` <character>.
+      ! Can't combine <integer> and `.default` <character>.
 
 # `NULL` formula element throws meaningful error
 
